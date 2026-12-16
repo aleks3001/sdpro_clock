@@ -1,0 +1,66 @@
+render_dashboard:
+  name: Render & Push Dashboard
+  description: Render a 240x240 JPEG card with Home Assistant sensor data and upload it to /photo/upload.
+  fields:
+    title:
+      name: Header Title
+      default: "HOME ASSISTANT"
+      selector:
+        text:
+    accent_color:
+      name: Accent Color (HEX)
+      default: "#00E676"
+      selector:
+        text:
+    background_color:
+      name: Background Color (HEX)
+      default: "#0D1117"
+      selector:
+        text:
+    show_time:
+      name: Show Current Time
+      default: true
+      selector:
+        boolean:
+    rows:
+      name: Data Rows (up to 4 items)
+      description: "List of dicts with keys: label, value, color"
+      example: '[{"label": "Battery", "value": "88%", "color": "#00E676"}]'
+      selector:
+        object:
+    footer:
+      name: Bottom Badge Text
+      default: ""
+      selector:
+        text:
+    filename:
+      name: Target Filename on Clock
+      default: "ha_status.jpg"
+      selector:
+        text:
+    solo_photo:
+      name: Disable Other Slideshow Files
+      description: Keep only this image enabled in /photo slideshow.
+      default: true
+      selector:
+        boolean:
+    switch_to_photo:
+      name: Switch Screen to Photo Theme
+      default: true
+      selector:
+        boolean:
+    force:
+      name: Force Upload (Ignore Cache)
+      default: false
+      selector:
+        boolean:
+
+delete_photo:
+  name: Delete Photo File
+  description: Delete a file from the clock's /photo storage.
+  fields:
+    filename:
+      name: Filename
+      example: "space man.gif"
+      selector:
+        text:

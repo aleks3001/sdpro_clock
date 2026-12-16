@@ -1,0 +1,9 @@
+{
+  "domain": "sdpro_clock",
+  "name": "SD Pro Smart Weather Clock",
+  "version": "0.1.0",
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "requirements": [ "Pillow>=10.0.0" ],
+  "codeowners": [ "@your_github_username" ]
+}

@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to SD Pro Smart Weather Clock",
+        "description": "Enter the local IP address of your clock.",
+        "data": {
+          "host": "IP Address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the clock. Check the IP address and Wi-Fi connection."
+    },
+    "abort": {
+      "already_configured": "This clock is already configured."
+    }
+  }
+}
